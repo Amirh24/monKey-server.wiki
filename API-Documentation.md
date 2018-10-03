@@ -3,6 +3,7 @@ The following is a simple documentation for the monKey API:
 monKey image endpoint:
 
 http://bananomonkeys.herokuapp.com/image?address=<BANANO_WALLET_ADDRESS> 
+
 the image endpoint takes 3 parameters:
 
 * address - the wallet address from which the monkey image will be created.
