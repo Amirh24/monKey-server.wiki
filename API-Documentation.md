@@ -1,7 +1,9 @@
-The following is a simple documentation of the monKey API:
+The following is a simple documentation for the monKey API:
 
 monKey image endpoint:
+
 the image endpoint takes 3 parameters:
+
 * address - the wallet address from which the monkey image will be created.
 * acc - in case you wish to see the monkey without any accessories, you can add acc=n. By default, accessories is on.
 * bg - in case you wish to see the monkey with a fitting background color, you can add bg=t. By default, background is turned off
@@ -23,6 +25,7 @@ http://bananomonkeys.herokuapp.com/image?address=ban_1kbqdm6i9x1cmfzskz9xofm5348
 
 
 monKey data endpoint:
+
 api.monkeygen.com/<BANANO_WALLET_ADDRESS> 
 
 Example:
