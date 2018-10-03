@@ -1,7 +1,7 @@
 The following is a simple documentation for the monKey API:
 
 monKey image endpoint:
-
+http://bananomonkeys.herokuapp.com/image?address=<BANANO_WALLET_ADDRESS> 
 the image endpoint takes 3 parameters:
 
 * address - the wallet address from which the monkey image will be created.
@@ -13,11 +13,13 @@ The address parameter is mandatory, the rest is not as they have default values.
 
 Example:
 Monkey image with default values:
+
 http://bananomonkeys.herokuapp.com/image?address=ban_1kbqdm6i9x1cmfzskz9xofm53484n6zxsgp34opo4wtw3i8hz3d8hqwto14j
 
 ![Default values ](http://bananomonkeys.herokuapp.com/image?address=ban_1kbqdm6i9x1cmfzskz9xofm53484n6zxsgp34opo4wtw3i8hz3d8hqwto14j)
 
 The same monkey image without accessories, with background and in a png format:
+
 http://bananomonkeys.herokuapp.com/image?address=ban_1kbqdm6i9x1cmfzskz9xofm53484n6zxsgp34opo4wtw3i8hz3d8hqwto14j&bg=t&acc=n&format=png
 
 ![](http://bananomonkeys.herokuapp.com/image?address=ban_1kbqdm6i9x1cmfzskz9xofm53484n6zxsgp34opo4wtw3i8hz3d8hqwto14j&bg=t&acc=n&format=png)
